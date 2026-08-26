@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="sme-primary-grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#090D16" />
+  <path d="M256 64 L432 165.5 V368.5 L256 470 L80 368.5 V165.5 Z" stroke="url(#sme-primary-grad2)" stroke-width="14" stroke-linejoin="round" fill="none" opacity="0.4" />
+  <circle cx="256" cy="256" r="140" fill="#0F172A" stroke="url(#sme-primary-grad2)" stroke-width="12" />
+  <text x="256" y="278" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="80" letter-spacing="2">SME</text>
+  <text x="256" y="325" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="22" letter-spacing="6">CONSULTANCY</text>
+</svg>

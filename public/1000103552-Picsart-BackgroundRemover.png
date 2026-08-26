@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="sme-primary-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="50%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="sme-accent-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <filter id="sme-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Subtle Shape (Transparent Base) -->
+  <rect width="512" height="512" rx="112" fill="#090D16" />
+  
+  <!-- Outer Modern Geometric Diamond Hexagon Frame -->
+  <path d="M256 64 L432 165.5 V368.5 L256 470 L80 368.5 V165.5 Z" stroke="url(#sme-primary-grad)" stroke-width="14" stroke-linejoin="round" fill="none" opacity="0.4" />
+  <path d="M256 88 L410 177 V355 L256 444 L102 355 V177 Z" stroke="url(#sme-accent-grad)" stroke-width="6" stroke-linejoin="round" fill="none" opacity="0.8" />
+
+  <!-- Core Dynamic SME Growth Ascending Wings / S Symbol -->
+  <!-- Left Pillar / Wing (S curve start) -->
+  <path d="M148 330 C 148 240, 230 200, 270 170 C 310 140, 360 140, 360 190 C 360 250, 270 270, 220 300 C 170 330, 160 380, 230 400 C 300 420, 364 360, 364 360" stroke="url(#sme-primary-grad)" stroke-width="32" stroke-linecap="round" fill="none" filter="url(#sme-glow)" />
+
+  <!-- Ascending Growth Arrow Vector -->
+  <path d="M220 350 L340 180 M340 180 L270 175 M340 180 L345 250" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Central Strategic Monogram SME Crest -->
+  <circle cx="256" cy="256" r="46" fill="#0F172A" stroke="url(#sme-primary-grad)" stroke-width="8" />
+  <text x="256" y="267" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="34" letter-spacing="1">SME</text>
+
+  <!-- High-Precision Accents -->
+  <circle cx="432" cy="165.5" r="10" fill="#38BDF8" />
+  <circle cx="256" cy="64" r="10" fill="#6366F1" />
+  <circle cx="80" cy="368.5" r="10" fill="#10B981" />
+</svg>

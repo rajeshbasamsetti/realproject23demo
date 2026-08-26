@@ -1,0 +1,6 @@
+{
+  "name": "SME Consultancy",
+  "description": "Premier strategic management and technology consultancy platform for small, medium, and scaling enterprises featuring client case studies, verified outcomes, ROI estimator, and consultation booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
